@@ -1,0 +1,22 @@
+*PPD-Adobe: "4.3"
+*FormatVersion: "4.3"
+*FileVersion: "1.0"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*PCFileName: "MACLABEL.PPD"
+*Manufacturer: "Independent"
+*Product: "(Mac Label Bridge)"
+*ModelName: "Mac Label Bridge"
+*NickName: "Mac Label Bridge"
+*PSVersion: "(3010.000) 0"
+*LanguageLevel: "3"
+*ColorDevice: False
+*DefaultColorSpace: Gray
+*OpenUI *PageSize/Media Size: PickOne
+*DefaultPageSize: Label76x130
+*PageSize Label76x130/76 x 130 mm: "<</PageSize[215.433 368.504]>>setpagedevice"
+*CloseUI: *PageSize
+*DefaultImageableArea: Label76x130
+*ImageableArea Label76x130: "0 0 215.433 368.504"
+*DefaultPaperDimension: Label76x130
+*PaperDimension Label76x130: "215.433 368.504"
