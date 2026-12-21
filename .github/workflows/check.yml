@@ -1,0 +1,15 @@
+name: Source checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Offline tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Source-only audit
+        run: python3 scripts/release.py
+      - name: Compile original sources
+        run: python3 scripts/build.py
